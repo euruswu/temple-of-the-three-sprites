@@ -1,16 +1,36 @@
 [gd_scene format=3 uid="uid://dc2xbert5wgs7"]
 
+[ext_resource type="Script" uid="uid://bld4e3nrsx7ph" path="res://world.gd" id="1_dwbse"]
 [ext_resource type="PackedScene" uid="uid://c6umqcpb2udf7" path="res://priest.tscn" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://depp64vhyxjcl" path="res://stream.gd" id="2_gbfbk"]
+[ext_resource type="Script" uid="uid://cgpm8w4lrlg5i" path="res://forest.gd" id="2_pkg7o"]
 [ext_resource type="PackedScene" uid="uid://dfypab1wg8uq" path="res://knight.tscn" id="2_tlwt5"]
 [ext_resource type="PackedScene" uid="uid://rtofplyb1d0r" path="res://architect.tscn" id="3_aqk2v"]
+[ext_resource type="Script" uid="uid://bjt26xd12v4kt" path="res://brick.gd" id="4_aqk2v"]
+[ext_resource type="Script" uid="uid://dsjreg2om4wgy" path="res://temple_site.gd" id="5_036b0"]
 
 [node name="World" type="Node2D" unique_id=712164753]
+script = ExtResource("1_dwbse")
+
+[node name="Stream" type="Node2D" parent="." unique_id=84741952]
+script = ExtResource("2_gbfbk")
+
+[node name="Forest" type="Node2D" parent="." unique_id=506240547]
+script = ExtResource("2_pkg7o")
 
 [node name="Priest" parent="." unique_id=1225295979 instance=ExtResource("1_f3sb7")]
-position = Vector2(300, 250)
+position = Vector2(570, 270)
 
 [node name="Knight" parent="." unique_id=282444181 instance=ExtResource("2_tlwt5")]
-position = Vector2(500, 250)
+position = Vector2(650, 245)
 
 [node name="Architect" parent="." unique_id=1429242773 instance=ExtResource("3_aqk2v")]
-position = Vector2(700, 250)
+position = Vector2(730, 300)
+
+[node name="Brick" type="Node2D" parent="." unique_id=129551855]
+position = Vector2(255, 125)
+script = ExtResource("4_aqk2v")
+
+[node name="TempleSite" type="Node2D" parent="." unique_id=576656614]
+position = Vector2(640, 325)
+script = ExtResource("5_036b0")
